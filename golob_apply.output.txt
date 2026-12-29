@@ -1,0 +1,38 @@
+Golob 2023, afatinib film-coated tablets in alu-alu blisters; NDMA in ppb (read from Fig. 3)
+--- FCT 1 (crospovidone with 9.0 ppm nitrite): P0 10.9 ppb; 40 °C plateau mean 44.9 (L 34.0); room temperature last value, rising 40.5 (L 29.6); φ40 0.049, φRT 0.043 of 429 ppb nitrite; D = logit φ40 − logit φRT = +0.145 ± 0.213
+    room temperature 25 °C (Δx 0.0193): φRT ≥ last value → ΔEa ≥ -7.5 (point), one-sided 95 % lower bound -25.6 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    room temperature 20 °C (Δx 0.0262): φRT ≥ last value → ΔEa ≥ -5.5 (point), one-sided 95 % lower bound -18.9 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    observed relative SD of the 40 °C plateau points: 0.090 (assumed 0.129)
+--- FCT 1, 12 months as the room-temperature value (check): P0 10.9 ppb; 40 °C plateau mean 44.9 (L 34.0); room temperature last value, rising 34.2 (L 23.3); φ40 0.049, φRT 0.034 of 429 ppb nitrite; D = logit φ40 − logit φRT = +0.394 ± 0.225
+    room temperature 25 °C (Δx 0.0193): φRT ≥ last value → ΔEa ≥ -20.4 (point), one-sided 95 % lower bound -39.6 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    room temperature 20 °C (Δx 0.0262): φRT ≥ last value → ΔEa ≥ -15.0 (point), one-sided 95 % lower bound -29.2 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    observed relative SD of the 40 °C plateau points: 0.090 (assumed 0.129)
+--- FCT 2 (crospovidone < 0.2 ppm nitrite; P0 below the 5 ppb LOQ, values near it): P0 3.2 ppb; 40 °C plateau mean 8.4 (L 5.2); room temperature plateau 7.8 (L 4.6); φ40 0.045, φRT 0.040 of 71 ppb nitrite; D = logit φ40 − logit φRT = +0.128 ± 0.207
+    room temperature 25 °C (Δx 0.0193): ΔEa = -6.6 ± 10.7 kJ/mol, two-sided 95 % -28 to +14
+    room temperature 20 °C (Δx 0.0262): ΔEa = -4.9 ± 7.9 kJ/mol, two-sided 95 % -20 to +11
+    observed relative SD of the 40 °C plateau points: 0.186 (assumed 0.129)
+--- FCT 2 without subtracting P0 (P0 = 0, sensitivity): P0 0.0 ppb; 40 °C plateau mean 8.4 (L 8.4); room temperature plateau 7.8 (L 7.8); φ40 0.073, φRT 0.068 of 71 ppb nitrite; D = logit φ40 − logit φRT = +0.080 ± 0.128
+    room temperature 25 °C (Δx 0.0193): ΔEa = -4.1 ± 6.6 kJ/mol, two-sided 95 % -17 to +9
+    room temperature 20 °C (Δx 0.0262): ΔEa = -3.0 ± 4.9 kJ/mol, two-sided 95 % -13 to +7
+    observed relative SD of the 40 °C plateau points: 0.186 (assumed 0.129)
+--- N0 sensitivity (the nitrite of Fig. 3 was measured after the study, not at manufacture): N0 halved and doubled
+--- FCT 1, N0 x0.5: P0 10.9 ppb; 40 °C plateau mean 44.9 (L 34.0); room temperature last value, rising 40.5 (L 29.6); φ40 0.098, φRT 0.086 of 214.5 ppb nitrite; D = logit φ40 − logit φRT = +0.153 ± 0.224
+    room temperature 25 °C (Δx 0.0193): φRT ≥ last value → ΔEa ≥ -7.9 (point), one-sided 95 % lower bound -27.0 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    room temperature 20 °C (Δx 0.0262): φRT ≥ last value → ΔEa ≥ -5.8 (point), one-sided 95 % lower bound -19.9 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    observed relative SD of the 40 °C plateau points: 0.090 (assumed 0.129)
+--- FCT 2, N0 x0.5: P0 3.2 ppb; 40 °C plateau mean 8.4 (L 5.2); room temperature plateau 7.8 (L 4.6); φ40 0.091, φRT 0.080 of 35.5 ppb nitrite; D = logit φ40 − logit φRT = +0.134 ± 0.218
+    room temperature 25 °C (Δx 0.0193): ΔEa = -6.9 ± 11.3 kJ/mol, two-sided 95 % -29 to +15
+    room temperature 20 °C (Δx 0.0262): ΔEa = -5.1 ± 8.3 kJ/mol, two-sided 95 % -21 to +11
+    observed relative SD of the 40 °C plateau points: 0.186 (assumed 0.129)
+--- FCT 1, N0 x2.0: P0 10.9 ppb; 40 °C plateau mean 44.9 (L 34.0); room temperature last value, rising 40.5 (L 29.6); φ40 0.025, φRT 0.021 of 858.0 ppb nitrite; D = logit φ40 − logit φRT = +0.142 ± 0.207
+    room temperature 25 °C (Δx 0.0193): φRT ≥ last value → ΔEa ≥ -7.3 (point), one-sided 95 % lower bound -25.0 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    room temperature 20 °C (Δx 0.0262): φRT ≥ last value → ΔEa ≥ -5.4 (point), one-sided 95 % lower bound -18.4 kJ/mol; no upper bound (the room-temperature series has not reached its plateau)
+    observed relative SD of the 40 °C plateau points: 0.090 (assumed 0.129)
+--- FCT 2, N0 x2.0: P0 3.2 ppb; 40 °C plateau mean 8.4 (L 5.2); room temperature plateau 7.8 (L 4.6); φ40 0.023, φRT 0.020 of 142.0 ppb nitrite; D = logit φ40 − logit φRT = +0.125 ± 0.202
+    room temperature 25 °C (Δx 0.0193): ΔEa = -6.5 ± 10.5 kJ/mol, two-sided 95 % -27 to +14
+    room temperature 20 °C (Δx 0.0262): ΔEa = -4.8 ± 7.7 kJ/mol, two-sided 95 % -20 to +10
+    observed relative SD of the 40 °C plateau points: 0.186 (assumed 0.129)
+--- FCT 2 with its own plateau scatter as the relative SD (0.186): P0 3.2 ppb; 40 °C plateau mean 8.4 (L 5.2); room temperature plateau 7.8 (L 4.6); φ40 0.045, φRT 0.040 of 71 ppb nitrite; D = logit φ40 − logit φRT = +0.128 ± 0.299
+    room temperature 25 °C (Δx 0.0193): ΔEa = -6.6 ± 15.5 kJ/mol, two-sided 95 % -37 to +24
+    room temperature 20 °C (Δx 0.0262): ΔEa = -4.9 ± 11.4 kJ/mol, two-sided 95 % -27 to +17
+    observed relative SD of the 40 °C plateau points: 0.186 (assumed 0.186)

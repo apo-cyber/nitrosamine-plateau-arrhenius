@@ -1,0 +1,16 @@
+重みの評価点(段階 1 の推定値 / 当てはめ値)が被覆に効くかを、誤差の型を変えて確かめる(2026-09-24)。
+design  noise model                       ΔEa | weights at the Stage 1 estimates: cover UB, bias, SD/SE | weights at the fitted values: cover UB, bias, SD/SE | corr(ln SE², ln Q̂) estimates / fitted | median SE(ln Q̂) | Stage 1 failures
+ICH-2x2 relative: cv 0.10, floor 0.02     +0 | 0.950 -0.000 1.00 | 0.950 +0.002 1.02 | -0.31 / -0.40 | 0.116 | 0
+ICH-2x2 relative: cv 0.10, floor 0.02    +20 | 0.959 +0.002 0.99 | 0.958 +0.005 1.01 | -0.36 / -0.44 | 0.111 | 0
+ICH-2x2 mixed: cv 0.05, floor 0.05        +0 | 0.951 +0.000 1.00 | 0.950 +0.003 1.02 | -0.35 / -0.43 | 0.099 | 0
+ICH-2x2 mixed: cv 0.05, floor 0.05       +20 | 0.963 +0.003 0.99 | 0.958 +0.002 1.01 | -0.44 / -0.53 | 0.109 | 0
+ICH-2x2 absolute: cv 0, floor 0.10        +0 | 0.954 +0.001 1.00 | 0.951 +0.003 1.02 | -0.43 / -0.51 | 0.103 | 0
+ICH-2x2 absolute: cv 0, floor 0.10       +20 | 0.963 -0.001 0.99 | 0.955 -0.004 1.04 | -0.50 / -0.61 | 0.133 | 90
+4x2 40/ relative: cv 0.10, floor 0.02     +0 | 0.943 -0.006 1.01 | 0.951 +0.002 1.03 | -0.26 / -0.35 | 0.083 | 0
+4x2 40/ relative: cv 0.10, floor 0.02    +20 | 0.949 -0.003 1.01 | 0.949 +0.003 1.04 | -0.31 / -0.37 | 0.081 | 0
+4x2 40/ mixed: cv 0.05, floor 0.05        +0 | 0.948 -0.003 1.00 | 0.952 +0.002 1.03 | -0.29 / -0.37 | 0.072 | 0
+4x2 40/ mixed: cv 0.05, floor 0.05       +20 | 0.954 -0.000 1.00 | 0.950 +0.002 1.05 | -0.37 / -0.47 | 0.081 | 9
+4x2 40/ absolute: cv 0, floor 0.10        +0 | 0.953 -0.001 1.00 | 0.952 +0.004 1.04 | -0.36 / -0.44 | 0.075 | 0
+4x2 40/ absolute: cv 0, floor 0.10       +20 | 0.954 -0.004 1.02 | 0.934 -0.003 1.13 | -0.45 / -0.58 | 0.101 | 360
+
+Stage 1 variances on the log scale (relative error cv 0.10, isoconversion grid): Var(logit φ̂) = (c_L cv / (1 − φ))² = 0.0080, Var(ln κ̂) = (c_κ cv)² = 0.0221; paper-C's observed-weight term 2 v (1 − h) is then at most 0.044

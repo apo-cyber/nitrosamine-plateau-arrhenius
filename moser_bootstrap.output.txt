@@ -1,0 +1,60 @@
+Moser 2023 / Ashworth 2026 Table 2 のパラメトリック・ブートストラップ較正(2026-09-24)。
+
+=== hot temperature 40 °C, κ(40 °C)·4 wk = m4 = 6 (not identified; generating value) ===
+observed: cv 0.137, ℓ̂25 -1.179 ± 0.364 (φ̂25 0.235), ΔÊa -15.4 ± 19.9, ΔB̂ -0.0095; κ̂(30 °C) 0.128, 0.188 /wk
+bootstrap (20000 datasets from the fitted model): failures 0.026; a 30 °C series read as plateau-only in 0.002 of fits; cv* median 0.123 (5–95 % 0.046–0.230)
+  pivot quantile for ℓ25: bootstrap-t q = 3.727 (t₃ 2.353, z 1.645)
+  one-sided 95 % upper bound on φ(25/60), bootstrap-t                                         : 0.545 (54.0 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), t₃ (transformed first-order bound)                  : 0.420 (41.7 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), z                                                   : 0.359 (35.6 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), percentile                                          : 0.360 (35.7 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), basic                                               : 0.370 (36.7 % of the nitrite)
+  pivot quantile for ΔEa: bootstrap-t q = 3.570; upper bound on ΔEa: bootstrap-t +55.7, t₃ +31.5, z +17.3, percentile +17.8 kJ/mol
+  double bootstrap (2000 outer datasets × 2000 inner; 53 outer fits failed; MC SE 0.005): coverage of the one-sided 95 % bound on ℓ25 — bootstrap-t 0.925, t₃ 0.893, z 0.816, percentile 0.809; on ΔEa — bootstrap-t 0.923, t₃ 0.897, z 0.826
+  iterated bootstrap: calibrated nominal level λ = 0.9717 for ℓ25 (quantile of the inner pivot q = 4.828), λ = 0.9720 for ΔEa (q = 4.722); split-half check, λ from the first half applied to the second: coverage ℓ25 0.941, ΔEa 0.935
+  ⇒ calibrated one-sided 95 % upper bound on φ(25/60): 0.641 (63.5 % of the nitrite); on ΔEa: +78.6 kJ/mol
+
+-- sensitivity: κ(40 °C) (not identified by the data)
+=== hot temperature 40 °C, κ(40 °C)·4 wk = m4 = 3 (not identified; generating value) ===
+observed: cv 0.137, ℓ̂25 -1.179 ± 0.364 (φ̂25 0.235), ΔÊa -15.4 ± 19.9, ΔB̂ -0.0095; κ̂(30 °C) 0.128, 0.188 /wk
+bootstrap (20000 datasets from the fitted model): failures 0.026; a 30 °C series read as plateau-only in 0.002 of fits; cv* median 0.126 (5–95 % 0.048–0.237)
+  pivot quantile for ℓ25: bootstrap-t q = 3.533 (t₃ 2.353, z 1.645)
+  one-sided 95 % upper bound on φ(25/60), bootstrap-t                                         : 0.527 (52.2 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), t₃ (transformed first-order bound)                  : 0.420 (41.7 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), z                                                   : 0.359 (35.6 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), percentile                                          : 0.364 (36.1 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), basic                                               : 0.367 (36.3 % of the nitrite)
+  pivot quantile for ΔEa: bootstrap-t q = 3.162; upper bound on ΔEa: bootstrap-t +47.6, t₃ +31.5, z +17.3, percentile +20.4 kJ/mol
+  double bootstrap (1000 outer datasets × 2000 inner; 24 outer fits failed; MC SE 0.007): coverage of the one-sided 95 % bound on ℓ25 — bootstrap-t 0.915, t₃ 0.910, z 0.833, percentile 0.841; on ΔEa — bootstrap-t 0.906, t₃ 0.927, z 0.864
+  iterated bootstrap: calibrated nominal level λ = 0.9705 for ℓ25 (quantile of the inner pivot q = 4.414), λ = 0.9784 for ΔEa (q = 4.591); split-half check, λ from the first half applied to the second: coverage ℓ25 0.953, ΔEa 0.969
+  ⇒ calibrated one-sided 95 % upper bound on φ(25/60): 0.606 (60.0 % of the nitrite); on ΔEa: +76.0 kJ/mol
+
+=== hot temperature 40 °C, κ(40 °C)·4 wk = m4 = 10 (not identified; generating value) ===
+observed: cv 0.137, ℓ̂25 -1.179 ± 0.364 (φ̂25 0.235), ΔÊa -15.4 ± 19.9, ΔB̂ -0.0095; κ̂(30 °C) 0.128, 0.188 /wk
+bootstrap (20000 datasets from the fitted model): failures 0.026; a 30 °C series read as plateau-only in 0.002 of fits; cv* median 0.123 (5–95 % 0.046–0.230)
+  pivot quantile for ℓ25: bootstrap-t q = 3.747 (t₃ 2.353, z 1.645)
+  one-sided 95 % upper bound on φ(25/60), bootstrap-t                                         : 0.547 (54.2 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), t₃ (transformed first-order bound)                  : 0.420 (41.7 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), z                                                   : 0.359 (35.6 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), percentile                                          : 0.360 (35.7 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), basic                                               : 0.371 (36.7 % of the nitrite)
+  pivot quantile for ΔEa: bootstrap-t q = 3.591; upper bound on ΔEa: bootstrap-t +56.1, t₃ +31.5, z +17.3, percentile +17.7 kJ/mol
+  double bootstrap (1000 outer datasets × 2000 inner; 24 outer fits failed; MC SE 0.007): coverage of the one-sided 95 % bound on ℓ25 — bootstrap-t 0.932, t₃ 0.895, z 0.819, percentile 0.812; on ΔEa — bootstrap-t 0.930, t₃ 0.899, z 0.823
+  iterated bootstrap: calibrated nominal level λ = 0.9631 for ℓ25 (quantile of the inner pivot q = 4.315), λ = 0.9621 for ΔEa (q = 4.116); split-half check, λ from the first half applied to the second: coverage ℓ25 0.953, ΔEa 0.949
+  ⇒ calibrated one-sided 95 % upper bound on φ(25/60): 0.597 (59.2 % of the nitrite); on ΔEa: +66.5 kJ/mol
+
+-- sensitivity: hot temperature 45 °C (the CRCG slide's label)
+=== hot temperature 45 °C, κ(40 °C)·4 wk = m4 = 6 (not identified; generating value) ===
+observed: cv 0.137, ℓ̂25 -1.146 ± 0.323 (φ̂25 0.241), ΔÊa -10.4 ± 13.5, ΔB̂ -0.0095; κ̂(30 °C) 0.128, 0.188 /wk
+bootstrap (20000 datasets from the fitted model): failures 0.026; a 30 °C series read as plateau-only in 0.002 of fits; cv* median 0.123 (5–95 % 0.046–0.230)
+  pivot quantile for ℓ25: bootstrap-t q = 3.741 (t₃ 2.353, z 1.645)
+  one-sided 95 % upper bound on φ(25/60), bootstrap-t                                         : 0.516 (51.1 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), t₃ (transformed first-order bound)                  : 0.405 (40.1 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), z                                                   : 0.351 (34.8 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), percentile                                          : 0.352 (34.9 % of the nitrite)
+  one-sided 95 % upper bound on φ(25/60), basic                                               : 0.361 (35.8 % of the nitrite)
+  pivot quantile for ΔEa: bootstrap-t q = 3.570; upper bound on ΔEa: bootstrap-t +37.7, t₃ +21.3, z +11.8, percentile +12.1 kJ/mol
+  double bootstrap (1000 outer datasets × 2000 inner; 24 outer fits failed; MC SE 0.007): coverage of the one-sided 95 % bound on ℓ25 — bootstrap-t 0.931, t₃ 0.900, z 0.820, percentile 0.812; on ΔEa — bootstrap-t 0.928, t₃ 0.899, z 0.825
+  iterated bootstrap: calibrated nominal level λ = 0.9643 for ℓ25 (quantile of the inner pivot q = 4.377), λ = 0.9616 for ΔEa (q = 4.068); split-half check, λ from the first half applied to the second: coverage ℓ25 0.955, ΔEa 0.951
+  ⇒ calibrated one-sided 95 % upper bound on φ(25/60): 0.567 (56.2 % of the nitrite); on ΔEa: +44.4 kJ/mol
+

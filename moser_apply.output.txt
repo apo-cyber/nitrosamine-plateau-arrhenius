@@ -1,0 +1,76 @@
+=== Moser 2023 / Ashworth 2026 Table 2, 10 % drug load, wet granulation; hot temperature taken as 40 °C ===
+A. noise: ln(P13 - P0) - ln(P4 - P0) at the hot temperature = [-0.243 -0.173  0.152] -> cv = 0.137 (df 3). NB two of three pairs fall (-0.24, -0.17): noise, or loss of product (model assumes none) -> check in Moser 2023
+
+B. Stage 1
+  30/10: L =  21.7 %, SE(ln L) = 0.311 | two-point fit: κ = 0.128/wk (τ95 23 wk), m = κt = 0.51, 1.66; profile one-sided 95 % upper limit on L: 59.0 %; hard lower limit L >= P13 - P0 = 17.6 %
+  30/75: L =  25.0 %, SE(ln L) = 0.221 | two-point fit: κ = 0.188/wk (τ95 16 wk), m = κt = 0.75, 2.45; profile one-sided 95 % upper limit on L: 44.7 %; hard lower limit L >= P13 - P0 = 22.8 %
+  40/10: L =  20.5 %, SE(ln L) = 0.097 | plateau only: κ not identified (both points on the plateau), L = geometric mean, Var(ln L) = cv²/2
+  40/40: L =  23.7 %, SE(ln L) = 0.097 | plateau only: κ not identified (both points on the plateau), L = geometric mean, Var(ln L) = cv²/2
+  40/75: L =  34.1 %, SE(ln L) = 0.097 | plateau only: κ not identified (both points on the plateau), L = geometric mean, Var(ln L) = cv²/2
+
+C. Stage 2: logit φ = a - ΔEa x - ΔB h,  φ = L / (100 - P0)
+  RH 10: upper bound on ΔEa from the profile upper limit on L(30) and the lower 95 % limit on L(40): +152 kJ/mol (rests on the curvature between the two 30 °C points and on the model; the lower bound needs only that P rises monotonically)
+  RH 10: two-point Stage 1 -> ΔEa =   +5.5 ±  32.9 kJ/mol (Wald 95 % -59 to +70) | from the 13-week lower limit: ΔEa >= -15.1 (SE 16.3), one-sided 95 % lower bound -41.9
+  RH 75: upper bound on ΔEa from the profile upper limit on L(30) and the lower 95 % limit on L(40): +54 kJ/mol (rests on the curvature between the two 30 °C points and on the model; the lower bound needs only that P rises monotonically)
+  RH 75: two-point Stage 1 -> ΔEa =  -35.0 ±  26.1 kJ/mol (Wald 95 % -86 to +16) | from the 13-week lower limit: ΔEa >= -44.4 (SE 18.2), one-sided 95 % lower bound -74.4
+  pooled over RH (common ΔEa): lower-limit route ΔEa >= -28.1 (SE 12.1), one-sided 95 % lower bound -48.1 kJ/mol; the upper side (the direction in which the accelerated plateau understates the long-term one) is bounded only through the model, see the lines above
+  pooled two-point route: ΔEa = -19.4 ± 20.4 (Wald; resting on two-point fits with m = 0.5-2.4, see B)
+  ΔB from the three 40 °C plateaus: logit slope +0.0105 per %RH -> ΔB = -0.0105 ± 0.0029 per %RH
+
+D. The same study run to the plateau at 30 °C (same cv, φ = 0.25):
+  same two time points per condition, both on the plateau at 30 °C as at 40 °C (Var(ln L) = cv²/2): SE(ΔEa) = 14.4 kJ/mol per humidity, 10.2 pooled
+  isoconversion grid of six points (closed form (8), c_L = 0.626):
+  30 + 40 °C, one humidity: SE(ΔEa) = 12.7 kJ/mol
+  30 + 40 °C, two humidities pooled: SE(ΔEa) = 9.0 kJ/mol
+  30 / 40 / 50 °C, two humidities pooled: SE(ΔEa) = 4.6 kJ/mol
+
+F. Aligned with Section 3: minimum-distance second stage (reduces to the weighted regression of the five logits; the rate line is saturated at 30 °C and its temperature slope is not identified) and the second-order bound
+  ΔEa = -15.4 ± 19.9 kJ/mol, ΔB = -0.0095 ± 0.0027 per %RH (joint fit, 2 residual df, weighted RSS 1.67 vs χ²₂); logit φ(25/60) = -1.179 ± 0.364 → φ̂(25/60) = 0.235 = 23.3 % of the nitrite (plateau at storage)
+  Stage 1 at 30 °C: SE(ln κ̂) = 0.51 (RH 10), 0.44 (RH 75); corr(ln L̂, ln κ̂) = -0.95, -0.90; hat weights of ℓ̂25: 30/10 +0.54, 30/75 +0.99, 40/10 -0.21, 40/40 -0.19, 40/75 -0.13
+  one-sided 95 % upper bound on φ(25/60), t on the 3 df of cv = 2.353: SE(ln φ̂25) 0.279 | first-order 0.453 (44.9 %) | second-order, C taken as known 0.424 (42.0 %; transformed bound h(ℓ̂ + q SE) 0.420) | estimated-covariance term q²·Cov_Ω̂ = +0.485 in ln φ (Cov_Ω̂ +0.0875) → 0.689 (68.3 %) — NOT USABLE: the term exceeds half the standard error, the first-order expansion in the errors of Ω̂ does not hold
+  one-sided 95 % upper bound on φ(25/60), z = 1.645: SE(ln φ̂25) 0.279 | first-order 0.372 (36.9 %) | second-order, C taken as known 0.360 (35.7 %; transformed bound h(ℓ̂ + q SE) 0.359) | estimated-covariance term q²·Cov_Ω̂ = +0.237 in ln φ (Cov_Ω̂ +0.0875) → 0.457 (45.2 %) — NOT USABLE: the term exceeds half the standard error, the first-order expansion in the errors of Ω̂ does not hold
+  reading: the 36-month level at 25 °C / 60 % RH is at most this fraction of the initial nitrite whatever the rate; borrowed plateaus for comparison: 40/75 34.1 %, 30/75 (two-point, short of its plateau) 25.0 %
+  sensitivity, 30 °C SE(ln L) inflated to match the profile upper limits (×1.95 at RH 10, ×1.60 at RH 75; both ×1.95): ΔEa = -16.2 ± 37.2, φ̂(25/60) = 0.235, second-order bound with C taken as known 0.656 (65.0 %)
+  reading: the two-point fits at 30 °C determine κ̂ only to SE(ln κ̂) = 0.4–0.5 with corr(ln L̂, ln κ̂) ≈ −0.9, and Var(ln L̂) evaluated at κ̂ moves with it, so the Ω̂ of the 30 °C conditions is not a small perturbation (q²·Cov_Ω̂ exceeds the standard error) and the estimated-covariance term of the second-order bound is outside its range; what remains is the bound with C taken as known, resting on the normal approximation at 30 °C, and the upper side of ΔEa bounded only through the model (Section C). A 30 °C series run to its plateau removes both (Section D). This is the design lesson of Section 3.3, not a property of the estimator.
+
+----------------------------------------------------------------------------------------------------
+E. sensitivity: hot temperature 45 °C (the CRCG slide's label)
+=== Moser 2023 / Ashworth 2026 Table 2, 10 % drug load, wet granulation; hot temperature taken as 45 °C ===
+A. noise: ln(P13 - P0) - ln(P4 - P0) at the hot temperature = [-0.243 -0.173  0.152] -> cv = 0.137 (df 3). NB two of three pairs fall (-0.24, -0.17): noise, or loss of product (model assumes none) -> check in Moser 2023
+
+B. Stage 1
+  30/10: L =  21.7 %, SE(ln L) = 0.311 | two-point fit: κ = 0.128/wk (τ95 23 wk), m = κt = 0.51, 1.66; profile one-sided 95 % upper limit on L: 59.0 %; hard lower limit L >= P13 - P0 = 17.6 %
+  30/75: L =  25.0 %, SE(ln L) = 0.221 | two-point fit: κ = 0.188/wk (τ95 16 wk), m = κt = 0.75, 2.45; profile one-sided 95 % upper limit on L: 44.7 %; hard lower limit L >= P13 - P0 = 22.8 %
+  40/10: L =  20.5 %, SE(ln L) = 0.097 | plateau only: κ not identified (both points on the plateau), L = geometric mean, Var(ln L) = cv²/2
+  40/40: L =  23.7 %, SE(ln L) = 0.097 | plateau only: κ not identified (both points on the plateau), L = geometric mean, Var(ln L) = cv²/2
+  40/75: L =  34.1 %, SE(ln L) = 0.097 | plateau only: κ not identified (both points on the plateau), L = geometric mean, Var(ln L) = cv²/2
+
+C. Stage 2: logit φ = a - ΔEa x - ΔB h,  φ = L / (100 - P0)
+  RH 10: upper bound on ΔEa from the profile upper limit on L(30) and the lower 95 % limit on L(45): +103 kJ/mol (rests on the curvature between the two 30 °C points and on the model; the lower bound needs only that P rises monotonically)
+  RH 10: two-point Stage 1 -> ΔEa =   +3.7 ±  22.3 kJ/mol (Wald 95 % -40 to +47) | from the 13-week lower limit: ΔEa >= -10.2 (SE 11.0), one-sided 95 % lower bound -28.4
+  RH 75: upper bound on ΔEa from the profile upper limit on L(30) and the lower 95 % limit on L(45): +36 kJ/mol (rests on the curvature between the two 30 °C points and on the model; the lower bound needs only that P rises monotonically)
+  RH 75: two-point Stage 1 -> ΔEa =  -23.7 ±  17.7 kJ/mol (Wald 95 % -58 to +11) | from the 13-week lower limit: ΔEa >= -30.1 (SE 12.3), one-sided 95 % lower bound -50.4
+  pooled over RH (common ΔEa): lower-limit route ΔEa >= -19.1 (SE 8.2), one-sided 95 % lower bound -32.6 kJ/mol; the upper side (the direction in which the accelerated plateau understates the long-term one) is bounded only through the model, see the lines above
+  pooled two-point route: ΔEa = -13.1 ± 13.8 (Wald; resting on two-point fits with m = 0.5-2.4, see B)
+  ΔB from the three 45 °C plateaus: logit slope +0.0105 per %RH -> ΔB = -0.0105 ± 0.0029 per %RH
+
+D. The same study run to the plateau at 30 °C (same cv, φ = 0.25):
+  same two time points per condition, both on the plateau at 30 °C as at 45 °C (Var(ln L) = cv²/2): SE(ΔEa) = 9.7 kJ/mol per humidity, 6.9 pooled
+  isoconversion grid of six points (closed form (8), c_L = 0.626):
+  30 + 45 °C, one humidity: SE(ΔEa) = 8.6 kJ/mol
+  30 + 45 °C, two humidities pooled: SE(ΔEa) = 6.1 kJ/mol
+  30 / 45 / 55 °C, two humidities pooled: SE(ΔEa) = 3.7 kJ/mol
+
+F. Aligned with Section 3 (hot temperature 45 °C): minimum-distance second stage (reduces to the weighted regression of the five logits; the rate line is saturated at 30 °C and its temperature slope is not identified) and the second-order bound
+  ΔEa = -10.4 ± 13.5 kJ/mol, ΔB = -0.0095 ± 0.0027 per %RH (joint fit, 2 residual df, weighted RSS 1.67 vs χ²₂); logit φ(25/60) = -1.146 ± 0.323 → φ̂(25/60) = 0.241 = 23.9 % of the nitrite (plateau at storage)
+  Stage 1 at 30 °C: SE(ln κ̂) = 0.51 (RH 10), 0.44 (RH 75); corr(ln L̂, ln κ̂) = -0.95, -0.90; hat weights of ℓ̂25: 30/10 +0.48, 30/75 +0.88, 40/10 -0.18, 40/40 -0.12, 40/75 -0.05
+  one-sided 95 % upper bound on φ(25/60), t on the 3 df of cv = 2.353: SE(ln φ̂25) 0.245 | first-order 0.430 (42.6 %) | second-order, C taken as known 0.408 (40.4 %; transformed bound h(ℓ̂ + q SE) 0.405) | estimated-covariance term q²·Cov_Ω̂ = +0.429 in ln φ (Cov_Ω̂ +0.0775) → 0.626 (62.0 %) — NOT USABLE: the term exceeds half the standard error, the first-order expansion in the errors of Ω̂ does not hold
+  one-sided 95 % upper bound on φ(25/60), z = 1.645: SE(ln φ̂25) 0.245 | first-order 0.361 (35.8 %) | second-order, C taken as known 0.352 (34.9 %; transformed bound h(ℓ̂ + q SE) 0.351) | estimated-covariance term q²·Cov_Ω̂ = +0.210 in ln φ (Cov_Ω̂ +0.0775) → 0.434 (43.0 %) — NOT USABLE: the term exceeds half the standard error, the first-order expansion in the errors of Ω̂ does not hold
+  reading: the 36-month level at 25 °C / 60 % RH is at most this fraction of the initial nitrite whatever the rate; borrowed plateaus for comparison: 40/75 34.1 %, 30/75 (two-point, short of its plateau) 25.0 %
+  sensitivity, 30 °C SE(ln L) inflated to match the profile upper limits (×1.95 at RH 10, ×1.60 at RH 75; both ×1.95): ΔEa = -11.0 ± 25.2, φ̂(25/60) = 0.242, second-order bound with C taken as known 0.608 (60.2 %)
+  reading: the two-point fits at 30 °C determine κ̂ only to SE(ln κ̂) = 0.4–0.5 with corr(ln L̂, ln κ̂) ≈ −0.9, and Var(ln L̂) evaluated at κ̂ moves with it, so the Ω̂ of the 30 °C conditions is not a small perturbation (q²·Cov_Ω̂ exceeds the standard error) and the estimated-covariance term of the second-order bound is outside its range; what remains is the bound with C taken as known, resting on the normal approximation at 30 °C, and the upper side of ΔEa bounded only through the model (Section C). A 30 °C series run to its plateau removes both (Section D). This is the design lesson of Section 3.3, not a property of the estimator.
+
+G. sensitivity: the nitrite N0, calculated from database averages, halved or doubled (hot temperature 40 °C; s = 1 reproduces F)
+  N0 x0.5: ΔEa = -20.1 ± 30.0 kJ/mol, ΔB = -0.0136 ± 0.0047 per %RH (2.9 SE from zero); φ̂(25/60) = 0.485; plateau at storage = 23.8 % of the calculated nitrite
+  N0 x1.0: ΔEa = -15.4 ± 19.9 kJ/mol, ΔB = -0.0095 ± 0.0027 per %RH (3.5 SE from zero); φ̂(25/60) = 0.235; plateau at storage = 23.3 % of the calculated nitrite
+  N0 x2.0: ΔEa = -13.5 ± 17.1 kJ/mol, ΔB = -0.0082 ± 0.0023 per %RH (3.6 SE from zero); φ̂(25/60) = 0.117; plateau at storage = 23.2 % of the calculated nitrite

@@ -1,0 +1,6 @@
+figure: fig1_borrowing.png / .pdf / .tiff
+figure: fig2_packaging.png / .pdf / .tiff
+  60 % RH throughout (storage condition)   P/N0 at 12 mo 0.285, at 36 mo 0.300
+  bottle: 30 % rising to 60 %              P/N0 at 12 mo 0.232, at 36 mo 0.271
+  blister: 30 % throughout                 P/N0 at 12 mo 0.162, at 36 mo 0.230
+  plateau fraction at constant h: 60 % 0.300, 30 % 0.238

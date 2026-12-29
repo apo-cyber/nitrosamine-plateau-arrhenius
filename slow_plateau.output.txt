@@ -1,0 +1,52 @@
+A product that has not reached its plateau at 25 °C by 36 months.
+columns: coverage (median bound/level) of the Q bound, its second-order version, the plateau bound and the rule at u_rule 4.5 and 3.0 | share of replicates in which the rule used the Q bound | median ln Q̂ − ln Q
+
+-- 2 × 2
+τ95    12 u 9.00 (price 1.000) ΔEa  +0 | fail    0 | Q 0.948 (1.22) | 2nd 0.943 (1.21) | plateau 0.948 (1.22) | rule 4.5 0.948 (1.22) uses Q 0.71 | rule 3.0 0.948 (1.22) uses Q 0.96 | bias -0.003
+τ95    12 u 9.00 (price 1.000) ΔEa +20 | fail    0 | Q 0.958 (1.22) | 2nd 0.954 (1.21) | plateau 0.958 (1.22) | rule 4.5 0.958 (1.22) uses Q 0.64 | rule 3.0 0.958 (1.22) uses Q 0.94 | bias +0.004
+τ95    12 u 9.00 (price 1.000) ΔEa -20 | fail    0 | Q 0.956 (1.26) | 2nd 0.950 (1.25) | plateau 0.956 (1.26) | rule 4.5 0.956 (1.26) uses Q 0.70 | rule 3.0 0.956 (1.26) uses Q 0.97 | bias +0.004
+τ95    24 u 4.50 (price 1.011) ΔEa  +0 | fail    0 | Q 0.958 (1.19) | 2nd 0.951 (1.18) | plateau 0.963 (1.24) | rule 4.5 0.963 (1.24) uses Q 0.04 | rule 3.0 0.961 (1.23) uses Q 0.35 | bias -0.003
+τ95    24 u 4.50 (price 1.011) ΔEa +20 | fail    0 | Q 0.955 (1.18) | 2nd 0.944 (1.17) | plateau 0.961 (1.22) | rule 4.5 0.961 (1.22) uses Q 0.04 | rule 3.0 0.959 (1.22) uses Q 0.32 | bias -0.008
+τ95    24 u 4.50 (price 1.011) ΔEa -20 | fail    0 | Q 0.961 (1.23) | 2nd 0.951 (1.21) | plateau 0.966 (1.28) | rule 4.5 0.966 (1.28) uses Q 0.04 | rule 3.0 0.962 (1.27) uses Q 0.35 | bias -0.001
+τ95    36 u 3.00 (price 1.052) ΔEa  +0 | fail    0 | Q 0.946 (1.15) | 2nd 0.946 (1.15) | plateau 0.981 (1.29) | rule 4.5 0.981 (1.29) uses Q 0.00 | rule 3.0 0.979 (1.29) uses Q 0.05 | bias -0.011
+τ95    36 u 3.00 (price 1.052) ΔEa +20 | fail    0 | Q 0.947 (1.14) | 2nd 0.948 (1.15) | plateau 0.982 (1.28) | rule 4.5 0.982 (1.28) uses Q 0.00 | rule 3.0 0.981 (1.28) uses Q 0.04 | bias -0.017
+τ95    36 u 3.00 (price 1.052) ΔEa -20 | fail    0 | Q 0.954 (1.18) | 2nd 0.946 (1.17) | plateau 0.983 (1.33) | rule 4.5 0.983 (1.33) uses Q 0.00 | rule 3.0 0.980 (1.33) uses Q 0.04 | bias -0.011
+τ95    48 u 2.25 (price 1.118) ΔEa  +0 | fail    0 | Q 0.936 (1.14) | 2nd 0.941 (1.15) | plateau 0.994 (1.37) | rule 4.5 0.994 (1.37) uses Q 0.00 | rule 3.0 0.994 (1.37) uses Q 0.00 | bias -0.018
+τ95    48 u 2.25 (price 1.118) ΔEa +20 | fail    0 | Q 0.940 (1.14) | 2nd 0.945 (1.15) | plateau 0.995 (1.35) | rule 4.5 0.995 (1.35) uses Q 0.00 | rule 3.0 0.995 (1.35) uses Q 0.00 | bias -0.021
+τ95    48 u 2.25 (price 1.118) ΔEa -20 | fail    0 | Q 0.944 (1.15) | 2nd 0.946 (1.16) | plateau 0.992 (1.41) | rule 4.5 0.992 (1.41) uses Q 0.00 | rule 3.0 0.992 (1.41) uses Q 0.01 | bias -0.013
+τ95    72 u 1.50 (price 1.287) ΔEa  +0 | fail    0 | Q 0.953 (1.15) | 2nd 0.948 (1.16) | plateau 1.000 (1.58) | rule 4.5 1.000 (1.58) uses Q 0.00 | rule 3.0 1.000 (1.58) uses Q 0.00 | bias -0.018
+τ95    72 u 1.50 (price 1.287) ΔEa +20 | fail    0 | Q 0.959 (1.18) | 2nd 0.941 (1.17) | plateau 1.000 (1.56) | rule 4.5 1.000 (1.56) uses Q 0.00 | rule 3.0 1.000 (1.56) uses Q 0.00 | bias -0.014
+τ95    72 u 1.50 (price 1.287) ΔEa -20 | fail    0 | Q 0.943 (1.15) | 2nd 0.945 (1.16) | plateau 1.000 (1.62) | rule 4.5 1.000 (1.62) uses Q 0.00 | rule 3.0 1.000 (1.62) uses Q 0.00 | bias -0.018
+τ95   120 u 0.90 (price 1.685) ΔEa  +0 | fail    0 | Q 0.954 (1.24) | 2nd 0.938 (1.22) | plateau 1.000 (2.05) | rule 4.5 1.000 (2.05) uses Q 0.00 | rule 3.0 1.000 (2.05) uses Q 0.00 | bias -0.007
+τ95   120 u 0.90 (price 1.685) ΔEa +20 | fail    0 | Q 0.960 (1.28) | 2nd 0.945 (1.24) | plateau 1.000 (2.05) | rule 4.5 1.000 (2.05) uses Q 0.00 | rule 3.0 1.000 (2.05) uses Q 0.00 | bias -0.011
+τ95   120 u 0.90 (price 1.685) ΔEa -20 | fail    0 | Q 0.947 (1.21) | 2nd 0.940 (1.20) | plateau 1.000 (2.13) | rule 4.5 1.000 (2.13) uses Q 0.00 | rule 3.0 1.000 (2.13) uses Q 0.00 | bias -0.011
+
+-- 4 × 2
+τ95    12 u 9.00 (price 1.000) ΔEa  +0 | fail    0 | Q 0.947 (1.15) | 2nd 0.939 (1.14) | plateau 0.947 (1.15) | rule 4.5 0.947 (1.15) uses Q 0.92 | rule 3.0 0.947 (1.15) uses Q 1.00 | bias -0.004
+τ95    12 u 9.00 (price 1.000) ΔEa +20 | fail    0 | Q 0.953 (1.14) | 2nd 0.947 (1.14) | plateau 0.953 (1.14) | rule 4.5 0.953 (1.14) uses Q 0.88 | rule 3.0 0.953 (1.14) uses Q 1.00 | bias -0.005
+τ95    12 u 9.00 (price 1.000) ΔEa -20 | fail    0 | Q 0.957 (1.18) | 2nd 0.952 (1.17) | plateau 0.957 (1.18) | rule 4.5 0.957 (1.18) uses Q 0.93 | rule 3.0 0.957 (1.18) uses Q 1.00 | bias +0.000
+τ95    24 u 4.50 (price 1.011) ΔEa  +0 | fail    0 | Q 0.944 (1.13) | 2nd 0.938 (1.12) | plateau 0.957 (1.16) | rule 4.5 0.956 (1.16) uses Q 0.05 | rule 3.0 0.945 (1.15) uses Q 0.56 | bias -0.005
+τ95    24 u 4.50 (price 1.011) ΔEa +20 | fail    0 | Q 0.950 (1.12) | 2nd 0.943 (1.11) | plateau 0.963 (1.15) | rule 4.5 0.962 (1.15) uses Q 0.05 | rule 3.0 0.953 (1.14) uses Q 0.50 | bias -0.009
+τ95    24 u 4.50 (price 1.011) ΔEa -20 | fail    0 | Q 0.959 (1.16) | 2nd 0.953 (1.15) | plateau 0.965 (1.20) | rule 4.5 0.965 (1.20) uses Q 0.05 | rule 3.0 0.959 (1.19) uses Q 0.56 | bias -0.000
+τ95    36 u 3.00 (price 1.052) ΔEa  +0 | fail    0 | Q 0.947 (1.10) | 2nd 0.943 (1.10) | plateau 0.986 (1.21) | rule 4.5 0.986 (1.21) uses Q 0.00 | rule 3.0 0.981 (1.21) uses Q 0.04 | bias -0.010
+τ95    36 u 3.00 (price 1.052) ΔEa +20 | fail    0 | Q 0.938 (1.10) | 2nd 0.939 (1.10) | plateau 0.987 (1.20) | rule 4.5 0.987 (1.20) uses Q 0.00 | rule 3.0 0.985 (1.20) uses Q 0.05 | bias -0.014
+τ95    36 u 3.00 (price 1.052) ΔEa -20 | fail    0 | Q 0.953 (1.13) | 2nd 0.944 (1.12) | plateau 0.982 (1.25) | rule 4.5 0.982 (1.25) uses Q 0.00 | rule 3.0 0.977 (1.25) uses Q 0.04 | bias -0.005
+τ95    48 u 2.25 (price 1.118) ΔEa  +0 | fail    0 | Q 0.934 (1.09) | 2nd 0.945 (1.10) | plateau 0.999 (1.28) | rule 4.5 0.999 (1.28) uses Q 0.00 | rule 3.0 0.999 (1.28) uses Q 0.00 | bias -0.012
+τ95    48 u 2.25 (price 1.118) ΔEa +20 | fail    0 | Q 0.938 (1.09) | 2nd 0.948 (1.10) | plateau 0.999 (1.28) | rule 4.5 0.999 (1.28) uses Q 0.00 | rule 3.0 0.999 (1.28) uses Q 0.00 | bias -0.012
+τ95    48 u 2.25 (price 1.118) ΔEa -20 | fail    0 | Q 0.948 (1.11) | 2nd 0.946 (1.11) | plateau 0.999 (1.32) | rule 4.5 0.999 (1.32) uses Q 0.00 | rule 3.0 0.999 (1.32) uses Q 0.00 | bias -0.011
+τ95    72 u 1.50 (price 1.287) ΔEa  +0 | fail    0 | Q 0.926 (1.10) | 2nd 0.924 (1.11) | plateau 1.000 (1.48) | rule 4.5 1.000 (1.48) uses Q 0.00 | rule 3.0 1.000 (1.48) uses Q 0.00 | bias -0.013
+τ95    72 u 1.50 (price 1.287) ΔEa +20 | fail    0 | Q 0.945 (1.12) | 2nd 0.934 (1.12) | plateau 1.000 (1.47) | rule 4.5 1.000 (1.47) uses Q 0.00 | rule 3.0 1.000 (1.47) uses Q 0.00 | bias -0.009
+τ95    72 u 1.50 (price 1.287) ΔEa -20 | fail    0 | Q 0.937 (1.11) | 2nd 0.945 (1.11) | plateau 1.000 (1.52) | rule 4.5 1.000 (1.52) uses Q 0.00 | rule 3.0 1.000 (1.52) uses Q 0.00 | bias -0.009
+τ95   120 u 0.90 (price 1.685) ΔEa  +0 | fail    0 | Q 0.944 (1.16) | 2nd 0.933 (1.15) | plateau 1.000 (1.94) | rule 4.5 1.000 (1.94) uses Q 0.00 | rule 3.0 1.000 (1.94) uses Q 0.00 | bias -0.011
+τ95   120 u 0.90 (price 1.685) ΔEa +20 | fail    0 | Q 0.955 (1.19) | 2nd 0.944 (1.17) | plateau 1.000 (1.92) | rule 4.5 1.000 (1.92) uses Q 0.00 | rule 3.0 1.000 (1.92) uses Q 0.00 | bias -0.005
+τ95   120 u 0.90 (price 1.685) ΔEa -20 | fail    0 | Q 0.943 (1.14) | 2nd 0.935 (1.14) | plateau 1.000 (2.00) | rule 4.5 1.000 (2.00) uses Q 0.00 | rule 3.0 1.000 (2.00) uses Q 0.00 | bias -0.010
+
+Range over the designs and ΔEa, by τ95: coverage of Q bound | 2nd order | plateau bound | rule 4.5 | rule 3.0 | median bound/level, plateau bound vs Q bound
+   τ95    12 | 0.947–0.958 | 0.939–0.954 | 0.947–0.958 | 0.947–0.958 | 0.947–0.958 | 1.14–1.26 vs 1.14–1.26
+   τ95    24 | 0.944–0.961 | 0.938–0.953 | 0.957–0.966 | 0.956–0.966 | 0.945–0.962 | 1.15–1.28 vs 1.12–1.23
+   τ95    36 | 0.938–0.954 | 0.939–0.948 | 0.981–0.987 | 0.981–0.987 | 0.977–0.985 | 1.20–1.33 vs 1.10–1.18
+   τ95    48 | 0.934–0.948 | 0.941–0.948 | 0.992–0.999 | 0.992–0.999 | 0.992–0.999 | 1.28–1.41 vs 1.09–1.15
+   τ95    72 | 0.926–0.959 | 0.924–0.948 | 1.000–1.000 | 1.000–1.000 | 1.000–1.000 | 1.47–1.62 vs 1.10–1.18
+   τ95   120 | 0.943–0.960 | 0.933–0.945 | 1.000–1.000 | 1.000–1.000 | 1.000–1.000 | 1.92–2.13 vs 1.14–1.28
+
+Monte Carlo SE of a coverage near 0.95 with 4000 replicates: 0.0034. Elapsed 295 s
